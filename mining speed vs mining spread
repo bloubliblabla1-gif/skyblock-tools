@@ -1,0 +1,14 @@
+speed = int(input("mining speed"))
+speed_price = int(input("mining speed upgrade cost"))
+spread = int(input("mining spread"))
+spread_price = int(input("mining spread upgrade cost"))
+speed_ratio=((100/(speed/20)/speed_price))
+spread_ratio=(100/(spread/3)/spread_price)
+if speed_ratio>spread_ratio:
+    print("Buy speed for the best deal")
+    print("Buy speed for a",(speed_ratio*speed_price),"% increase")
+    print("Buy spread for a",(spread_ratio*speed_price),"% increase(btw the cost is relative to that of mining speed)")
+else:
+    print("Buy speed for the best deal")
+    print("Buy spread for a",(spread_ratio*spread_price),"% increase")
+    print("Buy speed for a",(speed_ratio*spread_price),"% increase(btw the cost is relative to that of mining spread)")
